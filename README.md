@@ -1,5 +1,8 @@
 # DapperIdentity
 
+[![NuGet](https://img.shields.io/nuget/v/Hymma.DapperIdentity.svg)](https://www.nuget.org/packages/Hymma.DapperIdentity/)
+[![CI Build](https://github.com/Hymma/DapperIdentity/actions/workflows/ci.yml/badge.svg)](https://github.com/Hymma/DapperIdentity/actions/workflows/ci.yml)
+
 A high-performance, Dapper-based implementation of ASP.NET Core Identity stores for SQL Server. This package provides a lightweight alternative to Entity Framework-based Identity stores.
 
 ## Features
